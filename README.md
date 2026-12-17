@@ -1,5 +1,7 @@
 # SensorGuard: Android Permission & Tracker Auditor
 
+<img src="docs/screenshots/icon.png" width="120" alt="SensorGuard icon">
+
 SensorGuard is an Android app (Java) that audits the apps installed on a phone: which dangerous and sensor-related permissions they hold, which known tracker SDK signatures they contain, and how much privacy exposure that adds up to — expressed as an explainable risk score from 0 to 100.
 
 Built by Md. Mursalin Ahmmed Zamzam, a 5th-semester B.Sc. CSE student at Northern University of Business and Technology, Khulna (NUBTK), as a learning and research project in smartphone sensor privacy.

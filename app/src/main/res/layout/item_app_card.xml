@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginHorizontal="14dp" android:layout_marginTop="10dp"
+    app:cardBackgroundColor="@color/sg_surface" app:cardCornerRadius="20dp"
+    app:cardElevation="0dp" app:strokeColor="@color/sg_stroke" app:strokeWidth="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="14dp" android:gravity="center_vertical">
+        <ImageView android:id="@+id/appIcon" android:layout_width="50dp" android:layout_height="50dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+            <TextView android:id="@+id/appName" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:maxLines="1" android:ellipsize="end" android:textColor="@color/sg_text"
+                android:textSize="17sp" android:textStyle="bold" />
+            <TextView android:id="@+id/appMeta" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:maxLines="1" android:ellipsize="end" android:textColor="@color/sg_muted" android:textSize="13sp" />
+            <TextView android:id="@+id/packageName" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:maxLines="1" android:ellipsize="end" android:textColor="#6E8B8B" android:textSize="11sp" />
+        </LinearLayout>
+        <TextView android:id="@+id/riskChip" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp" android:paddingVertical="6dp" android:textColor="#FFFFFF"
+            android:textSize="13sp" android:textStyle="bold" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

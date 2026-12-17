@@ -1,9 +1,12 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
     <style name="Base.Theme.SensorGuard" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/sg_cyan</item>
+        <item name="colorOnPrimary">#04282B</item>
+        <item name="colorSurface">@color/sg_surface</item>
+        <item name="colorOnSurface">@color/sg_text</item>
+        <item name="android:windowBackground">@color/sg_bg</item>
+        <item name="android:statusBarColor">@color/sg_bg</item>
+        <item name="android:navigationBarColor">@color/sg_bg</item>
     </style>
-
     <style name="Theme.SensorGuard" parent="Base.Theme.SensorGuard" />
 </resources>

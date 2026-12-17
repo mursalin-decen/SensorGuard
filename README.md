@@ -11,7 +11,8 @@ Built by Md. Mursalin Ahmmed Zamzam, a 5th-semester B.Sc. CSE student at Norther
 - Computes an explainable weighted risk score and level (Low / Medium / High / Critical)
 - Sorts apps by risk, shows device-level summary (average risk, level counts, total tracker signatures)
 - Detail screen per app with every permission marked dangerous (⚠), sensor-related (◉), granted/not granted, plus tracker signatures found (◆)
-- Exports the full audit dataset as CSV for analysis
+- Exports the full audit dataset as a real `.csv` file for analysis (Excel/Sheets)
+- Dark premium UI: app icons, colour-coded risk chips, search, risk/tracker filters, background scan with loading, scroll-hide header
 
 ## Risk score methodology
 The score measures **privacy exposure, not maliciousness**. A high score means an app holds powerful access; it does not mean the app misuses it.
@@ -44,7 +45,9 @@ Calibration check on one device: a notes app scored 2 (Low), Instagram 53 (High)
 - Architecture: `AuditEngine` holds all audit logic (permission classification, tracker signatures, scoring) as a reusable static engine; `MainActivity` (device scan + summary + CSV export) and `AppDetailActivity` (per-app detail) are display-only
 
 ## Status
-Working research prototype (v1 core complete): scan, scoring, tracker detection, detail view and CSV export are functional and tested on a real device. Planned: UI polish, search/filter, first-party vs third-party tracker separation, background scanning, and a short research report.
+v1.0 released: scan, scoring, tracker detection, detail view, search/filter, background scanning and CSV file export are functional and tested on a real device. Download the signed APK from [Releases](https://github.com/mursalin-decen/SensorGuard/releases). Planned: first-party vs third-party tracker separation and a short research report.
 
 ## Screenshots
-<!-- Add clean screenshots here. Crop/redact personal app lists before publishing. -->
+| Main dashboard | App detail |
+|---|---|
+| ![Main dashboard](docs/screenshots/main.png) | ![App detail](docs/screenshots/detail.png) |

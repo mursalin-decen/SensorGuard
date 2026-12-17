@@ -1,34 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp">
-
-    <TextView
-        android:id="@+id/appNameText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textSize="22sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:id="@+id/packageText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textSize="14sp" />
-    <TextView
-        android:id="@+id/summaryText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingTop="8dp"
-        android:paddingBottom="8dp"
-        android:textSize="15sp"
-        android:textStyle="bold" />
-
-    <ListView
-        android:id="@+id/permissionList"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/sg_bg" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_header" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/appNameText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:id="@+id/packageText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/sg_cyan" android:textSize="13sp" />
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="14dp"
+        app:cardBackgroundColor="@color/sg_surface" app:cardCornerRadius="20dp" app:cardElevation="0dp"
+        app:strokeColor="@color/sg_stroke" app:strokeWidth="1dp">
+        <TextView android:id="@+id/summaryText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="16dp" android:textColor="@color/sg_text" android:textSize="15sp"
+            android:lineSpacingMultiplier="1.25" />
+    </com.google.android.material.card.MaterialCardView>
+    <ListView android:id="@+id/permissionList" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:divider="@color/sg_stroke" android:dividerHeight="1dp"
+        android:paddingHorizontal="8dp" />
 </LinearLayout>

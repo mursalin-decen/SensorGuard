@@ -34,7 +34,9 @@ public class AppDetailActivity extends AppCompatActivity {
             AuditEngine.Result result =
                     AuditEngine.audit(getPackageManager(), packageName);
 
-            permissions.addAll(result.permissionLines);
+            ArrayList<String> sorted = new ArrayList<>(result.permissionLines);
+            sorted.sort((a, b) -> Integer.compare(rank(a), rank(b)));
+            permissions.addAll(sorted);
 
             summaryText.setText("Total: " + result.totalPermissions
                     + " | Granted: " + result.grantedCount
@@ -51,10 +53,14 @@ public class AppDetailActivity extends AppCompatActivity {
         }
 
         ArrayAdapter<String> adapter = new ArrayAdapter<>(
-                this,
-                android.R.layout.simple_list_item_1,
-                permissions
-        );
+                this, R.layout.item_permission, permissions);
         permissionList.setAdapter(adapter);
+    }
+
+    private int rank(String line) {
+        if (line.startsWith("⚠")) return 0;
+        if (line.startsWith("◉")) return 1;
+        if (line.startsWith("◆")) return 2;
+        return 3;
     }
 }
